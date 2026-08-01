@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>My Blog</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <h1>My Blog</h1>
+
+  <div id="auth-section">
+    <div id="logged-out-view">
+      <h3>Login</h3>
+      <input type="text" id="login-username" placeholder="Username">
+      <input type="password" id="login-password" placeholder="Password">
+      <button onclick="login()">Login</button>
+
+      <h3>Register</h3>
+      <input type="text" id="register-username" placeholder="Username">
+      <input type="password" id="register-password" placeholder="Password">
+      <button onclick="register()">Register</button>
+    </div>
+
+    <div id="create-post-section" style="display: none;">
+  <h3>Create a New Post</h3>
+  <input type="text" id="new-post-title" placeholder="Title"><br>
+  <textarea id="new-post-body" placeholder="What's on your mind?"></textarea><br>
+  <button onclick="createPost()">Publish</button>
+</div>
+
+<div id="posts"></div>
+    <div id="logged-in-view" style="display: none;">
+      <p>Logged in as <span id="current-username"></span></p>
+      <button onclick="logout()">Logout</button>
+    </div>
+  </div>
+
+  <div id="posts"></div>
+
+  <script src="app.js"></script>
+</body>
+</html>
